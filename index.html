@@ -648,6 +648,7 @@
 
     .hero-cards-fan {
       position: relative;
+      z-index: 5;
       width: 100%;
       max-width: 520px;
       height: 360px;
@@ -659,6 +660,7 @@
     /* Estado inicial fechado (maço empilhado no centro pronto para abrir) */
     .physical-card {
       position: absolute;
+      opacity: 1;
       width: 138px;
       height: 222px;
       border-radius: 10px;
@@ -2161,44 +2163,44 @@
 
               <div class="form-group">
                 <label for="oracleQuestionInput">3. Pergunta Realizada às Cartas</label>
-                <input type="text" id="oracleQuestionInput" class="form-control" value="Como evoluirá meu momento profissional nos próximos meses?" placeholder="Ex: O que preciso compreender sobre este relacionamento?" />
+        <!-- Composição artística de 5 cartas físicas sobre a mesa (HTML direto para visibilidade garantida) -->
+        <div class="hero-table-stage" aria-label="Cartas de Baralho Cigano dispostas sobre a mesa de leitura">
+          <div class="astral-halo"></div>
+          <div class="hero-cards-fan" id="heroCardsFan">
+            <div class="physical-card pc-1" onclick="openCardModal(1)" role="button" tabindex="0" aria-label="Ver carta 01 O Cavaleiro">
+              <span class="pc-num">01</span>
+              <div class="pc-art">
+                <svg viewBox="0 0 64 64" width="60" height="60" fill="none" aria-hidden="true"><path d="M12 42c6-12 16-18 28-20l-4-6 8-2-2 9c5 4 8 10 8 19H12Z" stroke="#481B31" stroke-width="2" fill="#C5A15A" fill-opacity="0.25"/><circle cx="38" cy="18" r="2.2" fill="#481B31"/></svg>
               </div>
-
-              <div class="form-group">
-                <label>4. Fotografia da Tiragem (JPG, PNG, WEBP)</label>
-                <div class="upload-dropzone">
-                  <p style="font-size:0.86rem; color:var(--parchment); margin-bottom:0.6rem;">
-                    Envie a foto das suas cartas sobre a mesa ou teste com uma tiragem demonstrativa.
-                  </p>
-                  <input type="file" id="oracleGalleryInput" accept="image/jpeg,image/png,image/webp" hidden />
-                  <input type="file" id="oracleCameraInput" accept="image/*" capture="environment" hidden />
-
-                  <div class="upload-actions">
-                    <button type="button" class="btn btn-outline btn-sm" onclick="document.getElementById('oracleCameraInput').click()">📷 Abrir Câmera</button>
-                    <button type="button" class="btn btn-outline btn-sm" onclick="document.getElementById('oracleGalleryInput').click()">🖼 Galeria</button>
-                    <button type="button" class="btn btn-wine btn-sm" id="useSamplePhotoBtn">✦ Usar Foto de Exemplo</button>
-                  </div>
-
-                  <div class="upload-preview-box" id="oraclePreviewBox">
-                    <img id="oraclePreviewImg" alt="Pré-visualização da tiragem enviada" />
-                    <div class="oracle-scanline" aria-hidden="true"></div>
-                  </div>
-                </div>
-              </div>
-
-              <button type="button" class="btn btn-gold" style="width:100%;" id="analyzeSpreadBtn">
-                Analisar Minha Tiragem
-              </button>
+              <span class="pc-name">O Cavaleiro</span>
             </div>
-
-            <!-- Painel Direito: Etapa de Confirmação e Resultado em 7 Seções -->
-            <div class="oracle-pane" id="oracleOutputPane">
-              <div style="text-align:center; padding:2.5rem 1rem; color:var(--muted-light);">
-                <p style="font-family:var(--font-display); color:var(--gold-light); margin-bottom:0.6rem;">AGUARDANDO SUA TIRAGEM</p>
-                <p style="font-size:0.9rem; max-width:420px; margin:0 auto;">
-                  Clique em <strong>"Usar Foto de Exemplo"</strong> ou envie uma fotografia real, depois clique em <strong>"Analisar Minha Tiragem"</strong> para vivenciar a etapa de confirmação das cartas e a interpretação didática completa.
-                </p>
+            <div class="physical-card pc-2" onclick="openCardModal(16)" role="button" tabindex="0" aria-label="Ver carta 16 A Estrela">
+              <span class="pc-num">16</span>
+              <div class="pc-art">
+                <svg viewBox="0 0 64 64" width="60" height="60" fill="none" aria-hidden="true"><path d="M32 8l6 16 17 1-13 10 5 17-15-10-15 10 5-17L9 25l17-1 6-16Z" stroke="#481B31" stroke-width="1.8" fill="#C5A15A" fill-opacity="0.45"/></svg>
               </div>
+              <span class="pc-name">A Estrela</span>
+            </div>
+            <div class="physical-card pc-3" onclick="openCardModal(24)" role="button" tabindex="0" aria-label="Ver carta 24 O Coração">
+              <span class="pc-num">24</span>
+              <div class="pc-art">
+                <svg viewBox="0 0 64 64" width="60" height="60" fill="none" aria-hidden="true"><path d="M32 50S12 37 12 23a11 11 0 0 1 20-6 11 11 0 0 1 20 6c0 14-20 27-20 27Z" stroke="#7C1835" stroke-width="2" fill="#9E1B32" fill-opacity="0.35"/></svg>
+              </div>
+              <span class="pc-name">O Coração</span>
+            </div>
+            <div class="physical-card pc-4" onclick="openCardModal(31)" role="button" tabindex="0" aria-label="Ver carta 31 O Sol">
+              <span class="pc-num">31</span>
+              <div class="pc-art">
+                <svg viewBox="0 0 64 64" width="60" height="60" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="11" stroke="#B68324" stroke-width="2" fill="#E2C686" fill-opacity="0.7"/><path d="M32 8v8M32 48v8M8 32h8M48 32h8M15 15l6 6M43 43l6 6M49 15l-6 6M21 43l-6 6" stroke="#B68324" stroke-width="2" stroke-linecap="round"/></svg>
+              </div>
+              <span class="pc-name">O Sol</span>
+            </div>
+            <div class="physical-card pc-5" onclick="openCardModal(33)" role="button" tabindex="0" aria-label="Ver carta 33 A Chave">
+              <span class="pc-num">33</span>
+              <div class="pc-art">
+                <svg viewBox="0 0 64 64" width="60" height="60" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="10" stroke="#481B31" stroke-width="2.4" fill="#C5A15A" fill-opacity="0.3"/><path d="M31 31l20 20m-8-8l6-6m-2 10l6-6" stroke="#481B31" stroke-width="2.4" stroke-linecap="round"/></svg>
+              </div>
+              <span class="pc-name">A Chave</span>
             </div>
           </div>
         </div>
@@ -2566,7 +2568,7 @@
       {
         id: 'vintage',
         category: 'Edição Artística',
-        name: 'Petit Lenormand Vintage',
+        name: 'Lenormand Vintage Dourado',
         cardsCount: '36 Cartas (Gravuras Sépia)',
         short: 'Estética de manuscritos do século XIX com papel envelhecido, gravuras clássicas e molduras douradas.',
         fullDesc: 'Releitura artística inspirada nos primeiros baralhos europeus de salão, valorizando o contraste entre sépia, pergaminho e simbolismo limpo para facilitar a leitura visual.',
@@ -2578,16 +2580,16 @@
       },
       {
         id: 'celestial',
-        category: 'Edição Astrológica',
-        name: 'Baralho Cigano Celestial',
-        cardsCount: '36 Cartas + Correspondências',
-        short: 'Edição noturna com constelações douradas, fases da lua e diagramas astrológicos sutis.',
-        fullDesc: 'Une o sistema tradicional das 36 cartas a referências visuais do céu noturno, ideal para leituras introspectivas, ciclos lunares e desenvolvimento da intuição.',
-        features: ['Fundo azul-noite/obsidiana com ouro envelhecido', 'Fases lunares e constelações em cada lâmina', 'Harmonia visual para tiragens meditativas'],
-        usage: 'Muito apreciado em tiragens de autoconhecimento, ciclos lunares e leitura espiritual.',
-        relatedCourse: 'Curso 02 — Interpretação e Domínio das Caídas',
-        bgStyle: 'linear-gradient(135deg, #120E1D 0%, #321F44 100%)',
-        accentSvg: `<svg viewBox="0 0 220 140" width="210" height="135" fill="none"><circle cx="110" cy="70" r="46" stroke="#C5A15A" stroke-width="1.4" stroke-dasharray="4 5"/><path d="M120 42a26 26 0 1 0 0 56 20 20 0 1 1 0-56Z" fill="#E2C686" fill-opacity="0.85"/><circle cx="142" cy="52" r="2.5" fill="#E2C686"/><circle cx="152" cy="76" r="2" fill="#C5A15A"/><circle cx="72" cy="46" r="2" fill="#C5A15A"/></svg>`
+        category: 'Edição Especial',
+        name: 'Oráculo das Rosas e Encruzilhadas',
+        cardsCount: '36 Cartas (Simbolismo Ritual)',
+        short: 'Edição noturna que une rosas, encruzilhadas, fases da lua e chaves antigas em molduras douradas.',
+        fullDesc: 'Oráculo de estética refinada em preto carvão, vinho profundo e ouro envelhecido, criado para estudos aprofundados de caminhos, escolhas e sensibilidade intuitiva.',
+        features: ['Fundo obsidiana com ouro envelhecido e vinho', 'Simbologia de rosas, chaves e encruzilhadas', 'Harmonia visual para tiragens meditativas'],
+        usage: 'Muito apreciado em tiragens de autoconhecimento, abertura de caminhos e leitura espiritual.',
+        relatedCourse: 'Curso 03 — Formação Avançada e Especializações',
+        bgStyle: 'linear-gradient(135deg, #160D17 0%, #3A182B 100%)',
+        accentSvg: `<svg viewBox="0 0 220 140" width="210" height="135" fill="none"><path d="M110 16v108M54 70h112" stroke="#C5A15A" stroke-width="1.5" stroke-opacity="0.45"/><circle cx="110" cy="70" r="42" stroke="#C5A15A" stroke-width="1.4" stroke-dasharray="4 5"/><circle cx="110" cy="70" r="18" fill="#7C1835" fill-opacity="0.7" stroke="#E2C686" stroke-width="1.8"/><path d="M110 54c7 5 7 27 0 32-7-5-7-27 0-32Z" fill="#C5A15A" fill-opacity="0.75"/><circle cx="152" cy="44" r="2.5" fill="#E2C686"/><circle cx="68" cy="96" r="2.5" fill="#C5A15A"/></svg>`
       }
     ];
 
@@ -2847,6 +2849,27 @@
 
       startAutoPlay();
     }
+
+    let currentCardFilter = 'todas';
+
+    function renderCardsGallery() {
+      const query = (document.getElementById('cardSearchInput').value || '').trim().toLowerCase();
+      const grid = document.getElementById('cardsGalleryGrid');
+
+      const filtered = CARDS_DATA.filter(card => {
+        const matchesFilter = currentCardFilter === 'todas' || card.polarity === currentCardFilter;
+        const matchesQuery = !query ||
+          card.name.toLowerCase().includes(query) ||
+          String(card.num).includes(query) ||
+          String(card.num).padStart(2, '0').includes(query);
+        return matchesFilter && matchesQuery;
+      });
+
+      if (!filtered.length) {
+        grid.innerHTML = `<p style="grid-column:1/-1; text-align:center; padding:2rem; color:var(--ink-muted);">Nenhuma carta encontrada para "${query}".</p>`;
+        return;
+      }
+
       grid.innerHTML = filtered.map((card, idx) => {
         const isFav = APP_STATE.favorites.includes(card.num);
         const polClass = card.polarity === 'Positiva' ? 'pol-positiva' : (card.polarity === 'Neutra' ? 'pol-neutra' : 'pol-desafiadora');
@@ -3612,7 +3635,6 @@
         entries.forEach((entry) => {
           if (entry.intersectionRatio >= 0.35) {
             clearTimeout(openTimer);
-            // Breve respiro no primeiro carregamento (desktop) ou abertura fluida ao rolar (mobile)
             const delay = isFirstTrigger ? 350 : 120;
             openTimer = setTimeout(() => {
               stage.classList.add('cards-open');
@@ -3628,6 +3650,15 @@
       });
 
       observer.observe(stage);
+
+      // Fallback automático após 400ms caso a mesa já esteja visível na tela inicial
+      setTimeout(() => {
+        const rect = stage.getBoundingClientRect();
+        if (rect.top < window.innerHeight && rect.bottom > 0) {
+          stage.classList.add('cards-open');
+          isFirstTrigger = false;
+        }
+      }, 400);
     }
 
     function closeMobileMenu() {
@@ -3637,21 +3668,13 @@
     }
 
     document.addEventListener('DOMContentLoaded', () => {
-      renderHeroCards();
-      initHeroCardsFanObserver();
-      renderDecksCarousel();
-      initCarouselDrag();
-      renderCardsGallery();
-      renderSpreads();
-      initSpreadsDealObserver();
-      renderCourses();
-      initScrollRevealAndProgress();
-      generateTrainingExercise();
-      updateTrainingStats();
-
-      // Menu Mobile
-      document.getElementById('mobileMenuBtn').addEventListener('click', () => {
-        const drawer = document.getElementById('mobileDrawer');
+      try { initHeroCardsFanObserver(); } catch (e) { console.error('Hero observer error:', e); }
+      try { renderDecksCarousel(); initCarouselDrag(); } catch (e) { console.error('Carousel error:', e); }
+      try { renderCardsGallery(); } catch (e) { console.error('Gallery error:', e); }
+      try { renderSpreads(); initSpreadsDealObserver(); } catch (e) { console.error('Spreads error:', e); }
+      try { renderCourses(); } catch (e) { console.error('Courses error:', e); }
+      try { initScrollRevealAndProgress(); } catch (e) { console.error('Scroll reveal error:', e); }
+      try { generateTrainingExercise(); updateTrainingStats(); } catch (e) { console.error('Training error:', e); }
         const isOpen = drawer.classList.toggle('open');
         document.getElementById('mobileMenuBtn').setAttribute('aria-expanded', String(isOpen));
       });
