@@ -1489,6 +1489,11 @@
       100% { box-shadow: 0 0 0 0 rgba(226, 198, 134, 0); }
     }
 
+    .oracle-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
     @media (min-width: 980px) {
       .oracle-grid {
         grid-template-columns: 0.95fr 1.05fr;
@@ -1938,235 +1943,6 @@
         <div class="hero-table-stage" aria-label="Cartas de Baralho Cigano dispostas sobre a mesa de leitura">
           <div class="astral-halo"></div>
           <div class="hero-cards-fan" id="heroCardsFan">
-            <!-- Renderizado via JS usando os símbolos SVG autorais das cartas 01, 16, 24, 31, 33 -->
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         3. SEÇÃO INSTITUCIONAL (PERGAMINHO ANTIGO)
-         ====================================================================== -->
-    <section id="escola" class="section-padding bg-parchment">
-      <div class="container institutional-grid">
-        <div>
-          <span class="eyebrow">✦ Nossa Escola ✦</span>
-          <h2 class="section-title">MAIS DO QUE APRENDER CARTAS, APRENDER A INTERPRETAR.</h2>
-          <p class="section-subtitle" style="margin-bottom:1.25rem;">
-            O Santuário das Cartas nasceu para preservar a profundidade simbólica dos oráculos sem abrir mão de uma pedagogia clara, estruturada e contemporânea.
-          </p>
-          <p style="color:var(--ink-muted); font-size:0.96rem;">
-            Aqui você não decora frases prontas: você compreende a linguagem viva do Baralho Cigano, respeita as particularidades do Baralho de Pombagira e do Baralho de Exu, e conta com nossa Inteligência Artificial treinada como instrutora para revisar suas tiragens físicas feitas em casa.
-          </p>
-
-          <div class="pillar-list">
-            <div class="pillar-item reveal-on-scroll">
-              <h4>Tradição &amp; Respeito</h4>
-              <p>Fundamentos preservados por sistema, sem misturar linguagens de oráculos distintos.</p>
-            </div>
-            <div class="pillar-item reveal-on-scroll">
-              <h4>Didática Progressiva</h4>
-              <p>Da primeira carta até a leitura fluida da Mesa Real com estudos de casos reais.</p>
-            </div>
-            <div class="pillar-item reveal-on-scroll">
-              <h4>Prática Assistida por IA</h4>
-              <p>Fotografe sua tiragem na mesa e receba explicação passo a passo das combinações.</p>
-            </div>
-            <div class="pillar-item reveal-on-scroll">
-              <h4>Acervo de Referência</h4>
-              <p>Biblioteca das 36 cartas, diagramas de tiragens e exercícios comentados.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Gravura editorial SVG: Mesa de leitura, grimório, velas e astrolábio -->
-        <div class="editorial-engraving mystic-frame">
-          <svg viewBox="0 0 460 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustração de grimório aberto, cartas de Baralho Cigano, vela acesa e astrolábio">
-            <rect width="460" height="360" rx="12" fill="#181116" />
-            <circle cx="230" cy="145" r="115" stroke="#C5A15A" stroke-opacity="0.22" stroke-dasharray="4 6" />
-            <circle cx="230" cy="145" r="82" stroke="#C5A15A" stroke-opacity="0.32" />
-            <!-- Fases da Lua -->
-            <circle cx="155" cy="54" r="10" stroke="#C5A15A" stroke-width="1.2" />
-            <circle cx="230" cy="44" r="12" fill="#C5A15A" fill-opacity="0.22" stroke="#E2C686" stroke-width="1.3" />
-            <path d="M308 44a10 10 0 1 0 0 20 8 8 0 1 1 0-20Z" fill="#C5A15A" />
-            <!-- Grimório aberto -->
-            <path d="M85 245 Q155 220 230 245 Q305 220 375 245 L390 315 Q305 292 230 315 Q155 292 70 315 Z" fill="#E7D9BD" stroke="#C5A15A" stroke-width="2" />
-            <line x1="230" y1="245" x2="230" y2="315" stroke="#481B31" stroke-width="2" />
-            <path d="M110 264h95M115 278h88M120 292h80M255 264h95M255 278h88M255 292h80" stroke="#481B31" stroke-opacity="0.45" stroke-width="1.5" />
-            <!-- Três Cartas sobre o livro -->
-            <rect x="145" y="138" width="54" height="84" rx="5" transform="rotate(-12 145 138)" fill="#F2E8D5" stroke="#C5A15A" stroke-width="1.8" />
-            <rect x="203" y="122" width="56" height="88" rx="5" fill="#F2E8D5" stroke="#C5A15A" stroke-width="2" />
-            <rect x="262" y="138" width="54" height="84" rx="5" transform="rotate(12 262 138)" fill="#F2E8D5" stroke="#C5A15A" stroke-width="1.8" />
-            <path d="M231 150l5 12 13 2-10 9 3 13-11-6-11 6 3-13-10-9 13-2 5-12Z" fill="#481B31" />
-            <!-- Vela ritual -->
-            <rect x="46" y="210" width="24" height="72" rx="4" fill="#F5F0E8" stroke="#C5A15A" />
-            <path d="M58 184 C65 196 64 205 58 208 C52 205 51 196 58 184 Z" fill="#E2C686" />
-            <circle cx="58" cy="196" r="18" fill="#C5A15A" fill-opacity="0.18" />
-            <!-- Chave antiga -->
-            <circle cx="395" cy="186" r="13" stroke="#C5A15A" stroke-width="2" />
-            <path d="M395 199v52m0-16h12m-12 10h9" stroke="#C5A15A" stroke-width="2" stroke-linecap="round" />
-          </svg>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         4. CARROSSEL VISUAL DE BARALHOS
-         ====================================================================== -->
-    <section id="baralhos" class="section-padding bg-astral">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">✦ Acervo de Tradições ✦</span>
-          <h2 class="section-title">EXPLORE O UNIVERSO DOS ORÁCULOS</h2>
-          <p class="section-subtitle">
-            Conheça os sistemas estudados na escola. Cada baralho possui identidade simbólica própria, história e modo específico de leitura.
-          </p>
-          <div class="ornament-divider"><span>☽ ✦ ☾</span></div>
-        </div>
-
-        <div class="carousel-controls">
-          <button type="button" class="carousel-btn" id="deckPrevBtn" aria-label="Baralho anterior">←</button>
-          <span style="font-family:var(--font-display); font-size:0.78rem; color:var(--muted-light); letter-spacing:0.12em;">ARRASTE OU NAVEGUE</span>
-          <button type="button" class="carousel-btn" id="deckNextBtn" aria-label="Próximo baralho">→</button>
-        </div>
-
-        <div class="deck-carousel-viewport" id="deckViewport">
-          <div class="deck-track" id="deckTrack">
-            <!-- Renderizado dinamicamente via JS -->
-          </div>
-        </div>
-        <div class="carousel-dots" id="deckCarouselDots" role="tablist" aria-label="Selecionar baralho"></div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         5. GALERIA INTERATIVA DAS 36 CARTAS
-         ====================================================================== -->
-    <section id="galeria" class="section-padding bg-parchment">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">✦ Biblioteca Lenormand ✦</span>
-          <h2 class="section-title">CONHEÇA AS 36 CARTAS DO BARALHO CIGANO</h2>
-          <p class="section-subtitle">
-            Explore cada lâmina tradicional do 01 (O Cavaleiro) ao 36 (A Cruz). Clique em qualquer carta para abrir significados detalhados, áreas da vida e combinações.
-          </p>
-          <div class="ornament-divider"><span>✦</span></div>
-        </div>
-
-        <div class="gallery-toolbar">
-          <div class="search-input-wrap">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" />
-            </svg>
-            <input type="text" id="cardSearchInput" placeholder="Buscar por nome ou número (ex: 24, Coração, Chave)..." aria-label="Buscar carta por nome ou número" />
-          </div>
-          <div class="filter-pills" role="group" aria-label="Filtrar cartas por polaridade">
-            <button type="button" class="filter-pill active" data-filter="todas">Todas (36)</button>
-            <button type="button" class="filter-pill" data-filter="Positiva">Positivas</button>
-            <button type="button" class="filter-pill" data-filter="Neutra">Neutras</button>
-            <button type="button" class="filter-pill" data-filter="Desafiadora">Desafiadoras</button>
-          </div>
-        </div>
-
-        <div class="cards-grid" id="cardsGalleryGrid">
-          <!-- 36 cartas renderizadas dinamicamente -->
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         6. SEÇÃO DE MÉTODOS DE TIRAGEM
-         ====================================================================== -->
-    <section id="tiragens" class="section-padding bg-wine-sanctuary">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">✦ Arquitetura das Caídas ✦</span>
-          <h2 class="section-title">APRENDA A INTERPRETAR AS CAÍDAS</h2>
-          <p class="section-subtitle">
-            Cada método organiza as cartas em posições com funções próprias. Selecione uma tiragem para visualizar o diagrama ampliado e um exemplo prático.
-          </p>
-          <div class="ornament-divider"><span>✧ ☾ ✧</span></div>
-        </div>
-
-        <div class="spreads-grid" id="spreadsGrid">
-          <!-- 6 métodos de tiragem com diagramas reais -->
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         7. APRESENTAÇÃO DOS TRÊS CURSOS
-         ====================================================================== -->
-    <section id="cursos" class="section-padding bg-parchment">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">✦ Formação Completa ✦</span>
-          <h2 class="section-title">ESCOLHA SUA JORNADA DE APRENDIZADO</h2>
-          <p class="section-subtitle">
-            Três formações progressivas para você sair do absoluto zero até leituras avançadas e especializações em Baralho de Pombagira e Baralho de Exu.
-          </p>
-          <div class="ornament-divider"><span>✦</span></div>
-        </div>
-
-        <div class="courses-grid" id="coursesGrid">
-          <!-- 3 cursos comerciais renderizados via COURSE_PRICING -->
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         8. ORÁCULO IA — PRINCIPAL DIFERENCIAL
-         ====================================================================== -->
-    <section id="oraculo-ia" class="section-padding bg-velvet">
-      <div class="mystic-particles" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">✦ Tecnologia a Serviço da Tradição ✦</span>
-          <h2 class="section-title">AS CARTAS FALAM. A INTELIGÊNCIA ARTIFICIAL AJUDA VOCÊ A INTERPRETAR.</h2>
-          <p class="section-subtitle">
-            <strong>Seu Instrutor Particular de Cartas:</strong> fotografe sua tiragem feita fisicamente na mesa, confirme as cartas identificadas e aprenda o raciocínio completo de cada combinação.
-          </p>
-          <div class="ornament-divider"><span>☽ ✦ ☾</span></div>
-        </div>
-
-        <div class="oracle-app-shell">
-          <div class="oracle-topbar">
-            <div style="display:flex; align-items:center; gap:0.65rem;">
-              <strong style="font-family:var(--font-display); color:var(--gold-light); letter-spacing:0.08em;">ORÁCULO IA • INSTRUTORA VIRTUAL</strong>
-            </div>
-            <span class="demo-status-badge" id="oracleModeBadge"><span class="status-pulse-dot" aria-hidden="true"></span> Modo Demonstração Local (Base RAG Demonstrativa)</span>
-          </div>
-
-          <div class="oracle-grid">
-            <!-- Painel Esquerdo: Envio da Fotografia e Parâmetros -->
-            <div class="oracle-pane oracle-pane-left">
-              <div class="form-group">
-                <label for="oracleDeckSelect">1. Tipo de Baralho (Base RAG Isolada)</label>
-                <select id="oracleDeckSelect" class="form-control">
-                  <option value="cigano">Baralho Cigano (Sistema Lenormand — 36 Cartas)</option>
-                  <option value="pombagira">Baralho de Pombagira (Tradição Própria)</option>
-                  <option value="exu">Baralho de Exu (Tradição Própria)</option>
-                </select>
-              </div>
-
-              <div class="form-group">
-                <label for="oracleSpreadSelect">2. Método de Tiragem</label>
-                <select id="oracleSpreadSelect" class="form-control">
-                  <option value="3">Tiragem de 3 Cartas (Passado, Presente, Futuro)</option>
-                  <option value="1">Tiragem de 1 Carta (Conselho do Dia)</option>
-                  <option value="5">Tiragem de 5 Cartas (Linha do Tempo / Síntese)</option>
-                  <option value="cruz">Tiragem em Cruz (5 Cartas)</option>
-                  <option value="9">Tiragem de 9 Cartas (Grade 3x3)</option>
-                  <option value="mesa">Mesa Real (Amostra de Posições-Chave)</option>
-                </select>
-              </div>
-
-              <div class="form-group">
-                <label for="oracleQuestionInput">3. Pergunta Realizada às Cartas</label>
-        <!-- Composição artística de 5 cartas físicas sobre a mesa (HTML direto para visibilidade garantida) -->
-        <div class="hero-table-stage" aria-label="Cartas de Baralho Cigano dispostas sobre a mesa de leitura">
-          <div class="astral-halo"></div>
-          <div class="hero-cards-fan" id="heroCardsFan">
             <div class="physical-card pc-1" onclick="openCardModal(1)" role="button" tabindex="0" aria-label="Ver carta 01 O Cavaleiro">
               <span class="pc-num">01</span>
               <div class="pc-art">
@@ -2210,58 +1986,58 @@
     <!-- ======================================================================
          9. MÓDULO TREINE SUAS CAÍDAS
          ====================================================================== -->
-    <section id="treine" class="section-padding bg-parchment">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">✦ Laboratório Prático ✦</span>
-          <h2 class="section-title">PRATIQUE ATÉ DOMINAR A ARTE DA INTERPRETAÇÃO</h2>
-          <p class="section-subtitle">
-            Sorteie combinações aleatórias, escreva sua própria leitura e receba correção pedagógica baseada nos fundamentos das cartas — sem exigir uma única resposta engessada.
-          </p>
-          <div class="ornament-divider"><span>✦</span></div>
-        </div>
+              <div class="form-group">
+                <label for="oracleQuestionInput">3. Pergunta Realizada às Cartas</label>
+                <input type="text" id="oracleQuestionInput" class="form-control" placeholder="Ex: Como evoluirá minha vida profissional nos próximos meses?" />
+              </div>
 
-        <div class="training-shell">
-          <div class="training-controls">
-            <div class="form-group">
-              <label for="trainLevel">Nível de Dificuldade</label>
-              <select id="trainLevel" class="form-control">
-                <option value="Iniciante">Iniciante</option>
-                <option value="Intermediário">Intermediário</option>
-                <option value="Avançado">Avançado</option>
-              </select>
+              <div class="form-group">
+                <label>4. Fotografia da Sua Tiragem Física (JPG, PNG ou WEBP)</label>
+                <div class="upload-dropzone">
+                  <p style="font-size:0.86rem; color:var(--parchment); margin-bottom:0.5rem;">
+                    Fotografe sua tiragem sobre a mesa com boa iluminação ou teste com nossa foto demonstrativa.
+                  </p>
+                  <div class="upload-actions">
+                    <label class="btn btn-outline btn-sm" style="cursor:pointer;">
+                      Abrir Câmera
+                      <input type="file" id="oracleCameraInput" accept="image/jpeg,image/png,image/webp" capture="environment" style="display:none;" />
+                    </label>
+                    <label class="btn btn-outline btn-sm" style="cursor:pointer;">
+                      Escolher da Galeria
+                      <input type="file" id="oracleGalleryInput" accept="image/jpeg,image/png,image/webp" style="display:none;" />
+                    </label>
+                    <button type="button" class="btn btn-wine btn-sm" id="useSamplePhotoBtn">Usar Foto de Exemplo</button>
+                  </div>
+
+                  <div class="upload-preview-box" id="oraclePreviewBox">
+                    <img id="oraclePreviewImg" alt="Pré-visualização da fotografia da tiragem" />
+                    <div class="oracle-scanline" aria-hidden="true"></div>
+                  </div>
+                </div>
+              </div>
+
+              <button type="button" class="btn btn-gold" style="width:100%;" id="analyzeSpreadBtn">
+                Analisar Minha Tiragem
+              </button>
             </div>
-            <div class="form-group">
-              <label for="trainCount">Quantidade de Cartas</label>
-              <select id="trainCount" class="form-control">
-                <option value="2">2 Cartas (Combinação)</option>
-                <option value="3" selected>3 Cartas (Tríade)</option>
-                <option value="5">5 Cartas (Linha Completa)</option>
-              </select>
-            </div>
-            <button type="button" class="btn btn-wine" id="generateTrainingBtn">Sortear Nova Caída</button>
-          </div>
 
-          <div id="trainingPromptBox" style="background:rgba(72,27,49,0.08); border-left:3px solid var(--bg-wine); padding:0.9rem 1.1rem; border-radius:4px; margin-bottom:1rem;">
-            <strong style="font-family:var(--font-display); color:var(--bg-wine); font-size:0.84rem;">PERGUNTA DO EXERCÍCIO:</strong>
-            <p id="trainingQuestionText" style="margin-top:0.25rem; color:var(--ink-dark); font-family:var(--font-editorial); font-size:1.15rem;"></p>
-          </div>
-
-          <div class="drawn-cards-row" id="trainingCardsRow"></div>
-
-          <div class="form-group">
-            <label for="trainingAnswerInput" style="color:var(--bg-wine);">Sua Interpretação</label>
-            <textarea id="trainingAnswerInput" rows="4" class="form-control" style="background:#FFFDF8; color:var(--ink-dark); border-color:rgba(72,27,49,0.35);" placeholder="Escreva como você lê a sequência dessas cartas em relação à pergunta acima..."></textarea>
-          </div>
-
-          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem;">
-            <button type="button" class="btn btn-gold" id="submitTrainingBtn">Enviar Interpretação</button>
-            <div style="font-size:0.86rem; color:var(--ink-muted);">
-              Pontuação acumulada: <strong id="trainingScoreDisplay" style="color:var(--bg-wine);">0 pts</strong> • Exercícios concluídos: <strong id="trainingCountDisplay" style="color:var(--bg-wine);">0</strong>
+            <!-- Painel Direito: Confirmação e Resultado Didático em 7 Etapas -->
+            <div class="oracle-pane" id="oracleOutputPane">
+              <div class="oracle-result-block">
+                <h4>COMO FUNCIONA O ORÁCULO IA</h4>
+                <ol style="padding-left:1.2rem; display:flex; flex-direction:column; gap:0.45rem;">
+                  <li>Envie a fotografia da tiragem feita fisicamente em sua mesa.</li>
+                  <li>O sistema identifica as cartas e solicita sua confirmação caso haja dúvida visual.</li>
+                  <li>A IA consulta a base RAG isolada do baralho escolhido (Cigano, Pombagira ou Exu).</li>
+                  <li>Você recebe os significados individuais, combinações, relação com a pergunta e explicação didática.</li>
+                </ol>
+              </div>
+              <div class="oracle-result-block" style="border-color:var(--gold-dim);">
+                <h4>PRONTO PARA EXPERIMENTAR?</h4>
+                <p>Clique em <strong>"Usar Foto de Exemplo"</strong> à esquerda e depois em <strong>"Analisar Minha Tiragem"</strong> para ver a demonstração completa em 7 etapas.</p>
+              </div>
             </div>
           </div>
-
-          <div id="trainingFeedbackBox" class="training-feedback" style="display:none;"></div>
         </div>
       </div>
     </section>
@@ -2904,46 +2680,6 @@
       }).join('');
 
       initGallery3DChoreography();
-    }
-
-    let currentCardFilter = 'todas';
-
-    function renderCardsGallery() {
-      const query = (document.getElementById('cardSearchInput').value || '').trim().toLowerCase();
-      const grid = document.getElementById('cardsGalleryGrid');
-
-      const filtered = CARDS_DATA.filter(card => {
-        const matchesFilter = currentCardFilter === 'todas' || card.polarity === currentCardFilter;
-        const matchesQuery = !query ||
-          card.name.toLowerCase().includes(query) ||
-          String(card.num).includes(query) ||
-          String(card.num).padStart(2, '0').includes(query);
-        return matchesFilter && matchesQuery;
-      });
-
-      if (!filtered.length) {
-        grid.innerHTML = `<p style="grid-column:1/-1; text-align:center; padding:2rem; color:var(--ink-muted);">Nenhuma carta encontrada para "${query}".</p>`;
-        return;
-      }
-
-      grid.innerHTML = filtered.map(card => {
-        const isFav = APP_STATE.favorites.includes(card.num);
-        const polClass = card.polarity === 'Positiva' ? 'pol-positiva' : (card.polarity === 'Neutra' ? 'pol-neutra' : 'pol-desafiadora');
-        return `
-          <article class="lenormand-card" onclick="openCardModal(${card.num})">
-            <div class="card-top-row">
-              <span class="card-num-badge">${String(card.num).padStart(2, '0')}</span>
-              <button type="button" class="fav-btn ${isFav ? 'favorited' : ''}" onclick="event.stopPropagation(); toggleFavoriteCard(${card.num})" aria-label="Favoritar ${card.name}">
-                ${isFav ? '♥' : '♡'}
-              </button>
-            </div>
-            <div class="card-svg-box">${getCardSvg(card.num)}</div>
-            <h4>${card.name}</h4>
-            <p class="card-short">${card.short}</p>
-            <span class="polarity-tag ${polClass}">${card.polarity}</span>
-          </article>
-        `;
-      }).join('');
     }
 
     function toggleFavoriteCard(num) {
@@ -3675,6 +3411,10 @@
       try { renderCourses(); } catch (e) { console.error('Courses error:', e); }
       try { initScrollRevealAndProgress(); } catch (e) { console.error('Scroll reveal error:', e); }
       try { generateTrainingExercise(); updateTrainingStats(); } catch (e) { console.error('Training error:', e); }
+
+      // Menu mobile
+      document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+        const drawer = document.getElementById('mobileDrawer');
         const isOpen = drawer.classList.toggle('open');
         document.getElementById('mobileMenuBtn').setAttribute('aria-expanded', String(isOpen));
       });
